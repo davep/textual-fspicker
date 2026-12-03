@@ -1,8 +1,8 @@
 # ChangeLog
 
-## Unreleased
+## v1.1.0
 
-**Released: WiP**
+**Released: 2026-12-03**
 
 - Added the ability to type paths into the directory picker dialog. ([thanks
   to xMohnad](https://github.com/davep/textual-fspicker/pull/102))
