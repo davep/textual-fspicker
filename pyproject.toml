@@ -9,7 +9,7 @@ dependencies = [
     "textual>=1.0.0",
 ]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 keywords = [
     "terminal",
@@ -52,11 +52,12 @@ managed = true
 dev = [
     "pre-commit>=4.0.1",
     "mypy>=1.14.1",
-    "mkdocstrings[python]>=0.28.2",
-    "mkdocs-material>=9.6.5",
     "ruff>=0.9.8",
     "codespell>=2.4.1",
     "ruff>=0.12.9",
+    "ghp-import>=2.1.0",
+    "mkdocstrings[python]>=1.0.8",
+    "zensical>=0.1.0",
 ]
 
 [[tool.uv.index]]
